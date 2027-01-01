@@ -1,0 +1,1524 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پنل مدیریت و معماری فنی — ARTIST ESI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d1567db09d7bf783===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#111111',
+        'success': '#111111',
+        'on-success': '#FFFFFF',
+        'success-container': '#F2F2F2',
+        'on-success-container': '#111111',
+        'warning': '#555555',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#EBEBEB',
+        'on-warning-container': '#111111',
+        'light-primary': '#111111',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#262626',
+        'light-on-primary-container': '#F5F5F5',
+        'light-secondary': '#595959',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E5E5E5',
+        'light-on-secondary-container': '#111111',
+        'light-tertiary': '#333333',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#EAEAEA',
+        'light-on-tertiary-container': '#111111',
+        'light-error': '#111111',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#EAEAEA',
+        'light-on-error-container': '#111111',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#111111',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#EAEAEA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F7F7',
+        'light-surface-container': '#F2F2F2',
+        'light-surface-container-high': '#EBEBEB',
+        'light-surface-container-highest': '#E2E2E2',
+        'light-on-surface': '#111111',
+        'light-surface-variant': '#EBEBEB',
+        'light-on-surface-variant': '#555555',
+        'light-outline': '#858585',
+        'light-outline-variant': '#D9D9D9',
+        'light-inverse-surface': '#111111',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#D9D9D9',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#111111',
+        'dark-primary-container': '#262626',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#858585',
+        'dark-on-secondary': '#111111',
+        'dark-secondary-container': '#2E2E2E',
+        'dark-on-secondary-container': '#FFFFFF',
+        'dark-tertiary': '#CCCCCC',
+        'dark-on-tertiary': '#111111',
+        'dark-tertiary-container': '#262626',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFFFFF',
+        'dark-on-error': '#111111',
+        'dark-error-container': '#2E2E2E',
+        'dark-on-error-container': '#FFFFFF',
+        'dark-background': '#111111',
+        'dark-on-background': '#FFFFFF',
+        'dark-surface': '#111111',
+        'dark-surface-dim': '#111111',
+        'dark-surface-bright': '#262626',
+        'dark-surface-container-lowest': '#111111',
+        'dark-surface-container-low': '#1A1A1A',
+        'dark-surface-container': '#222222',
+        'dark-surface-container-high': '#2B2B2B',
+        'dark-surface-container-highest': '#333333',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-variant': '#2B2B2B',
+        'dark-on-surface-variant': '#CCCCCC',
+        'dark-outline': '#858585',
+        'dark-outline-variant': '#333333',
+        'dark-inverse-surface': '#FFFFFF',
+        'dark-inverse-on-surface': '#111111',
+        'dark-inverse-primary': '#555555',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'brand-display': ['36px', { lineHeight: '40px', letterSpacing: '2px', fontWeight: '700' }],
+        'brand-display-mobile': ['26px', { lineHeight: '32px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'display-lg': ['36px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-code': ['14px', { lineHeight: '20px', letterSpacing: '1px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row overflow-x-hidden">
+
+    <!-- Persistent Admin Sidebar -->
+    <aside class="w-full lg:w-72 shrink-0 border-b lg:border-b-0 lg:border-l border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <a href="../homepage/HomePage.html" class="flex flex-col">
+            <span data-component-id="typography-brand" data-component-type="typography" data-component-variant="display" data-design-text-token="brand-display-mobile" class="font-display text-brand-display-mobile text-light-primary tracking-widest uppercase" dir="ltr">ARTIST ESI</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase" dir="ltr">ADMIN &amp; CMS CONTROL</span>
+          </a>
+          <span class="lg:hidden rounded-full bg-light-surface-container px-3 py-1 font-label text-label-sm text-light-primary">پنل مدیر</span>
+        </div>
+
+        <nav aria-label="منوی مدیریت" class="flex flex-row lg:flex-col gap-gutter-xs overflow-x-auto pb-1 lg:pb-0">
+          <button type="button" onclick="switchAdminTab(&#39;overview&#39;)" id="admin-nav-overview" class="flex items-center gap-gutter-sm rounded-lg bg-light-surface-container px-gutter-md py-2.5 font-label text-label-lg text-light-primary whitespace-nowrap text-right">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span>داشبورد و رزروها</span>
+          </button>
+          <button type="button" onclick="switchAdminTab(&#39;homepage&#39;)" id="admin-nav-homepage" class="flex items-center gap-gutter-sm rounded-lg px-gutter-md py-2.5 font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low whitespace-nowrap text-right">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">web</span>
+            <span>صفحه اصلی و صفحات</span>
+          </button>
+          <button type="button" onclick="switchAdminTab(&#39;media&#39;)" id="admin-nav-media" class="flex items-center gap-gutter-sm rounded-lg px-gutter-md py-2.5 font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low whitespace-nowrap text-right">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_library</span>
+            <span>مدیریت تصاویر و گالری</span>
+          </button>
+          <button type="button" onclick="switchAdminTab(&#39;services&#39;)" id="admin-nav-services" class="flex items-center gap-gutter-sm rounded-lg px-gutter-md py-2.5 font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low whitespace-nowrap text-right">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">design_services</span>
+            <span>خدمات و قیمت‌ها</span>
+          </button>
+          <button type="button" onclick="switchAdminTab(&#39;schedule&#39;)" id="admin-nav-schedule" class="flex items-center gap-gutter-sm rounded-lg px-gutter-md py-2.5 font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low whitespace-nowrap text-right">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+            <span>تعطیلات و ساعات کاری</span>
+          </button>
+          <button type="button" onclick="switchAdminTab(&#39;barbers&#39;)" id="admin-nav-barbers" class="flex items-center gap-gutter-sm rounded-lg px-gutter-md py-2.5 font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low whitespace-nowrap text-right">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">badge</span>
+            <span>مدیریت آرایشگران</span>
+          </button>
+          <button type="button" onclick="switchAdminTab(&#39;reviews&#39;)" id="admin-nav-reviews" class="flex items-center gap-gutter-sm rounded-lg px-gutter-md py-2.5 font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low whitespace-nowrap text-right">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">reviews</span>
+            <span>نظرات مشتریان</span>
+          </button>
+          <button type="button" onclick="switchAdminTab(&#39;customers&#39;)" id="admin-nav-customers" class="flex items-center gap-gutter-sm rounded-lg px-gutter-md py-2.5 font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low whitespace-nowrap text-right">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+            <span>کاربران و مشتریان</span>
+          </button>
+          <button type="button" onclick="switchAdminTab(&#39;settings&#39;)" id="admin-nav-settings" class="flex items-center gap-gutter-sm rounded-lg px-gutter-md py-2.5 font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low whitespace-nowrap text-right">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+            <span>اطلاعات و تنظیمات سایت</span>
+          </button>
+          <button type="button" onclick="switchAdminTab(&#39;architecture&#39;)" id="admin-nav-architecture" class="flex items-center gap-gutter-sm rounded-lg px-gutter-md py-2.5 font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low whitespace-nowrap text-right">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">security</span>
+            <span>امنیت و اتصال Supabase</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="hidden lg:flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvE41Nh_NqihNegHFc6ot_XdbhO-yWww4G4iYGnKxFLOXR2yixuTW2iQBnyO7ggyZZnTT1Uh7TFsnP3zrGHiAG227d3lswTL_ZyWIiGDYI1ptGWvKjFL17P3KNbTT9Wm3Qv4q2TaMutL2agF-h6b7nI8dRLSRm0f5k35HrjoMQDcETYBb7tsmtE__lLk9uRdDJQOfCkJAP4JqsSWR6_1r7sMZHEu-xLxWRjbVQrRS2czYrrFI" alt="Artist Esi" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="543d385599e7b5ff===../../images/barber_esi.jpg">
+          <div>
+            <span data-design-text-token="label-md" class="block font-label text-label-md text-light-on-surface" dir="ltr">Artist Esi</span>
+            <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">مدیر کل (ADMIN)</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-xs pt-1">
+          <button type="button" onclick="openPreviewModal()" class="flex-1 rounded-full border border-light-outline-variant px-3 py-1.5 font-label text-label-sm text-light-on-surface hover:bg-light-surface-container-low">پیش‌نمایش</button>
+          <a href="../homepage/HomePage.html" class="flex-1 text-center rounded-full bg-light-primary text-light-on-primary px-3 py-1.5 font-label text-label-sm">مشاهده سایت</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Admin Workspace -->
+    <main class="flex-1 min-w-0 p-gutter-lg lg:p-gutter-xl pb-24 flex flex-col gap-gutter-xl">
+
+      <!-- 1. OVERVIEW & BOOKINGS -->
+      <section id="admin-tab-overview" class="flex flex-col gap-gutter-xl">
+        <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">داشبورد و مدیریت رزروها</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">آمار لحظه‌ای از دیتابیس (بدون مقادیر ساختگی) همراه با مدیریت کامل نوبت‌های آنلاین، تلفنی و حضوری</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" onclick="openNewBookingModal()" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-label text-label-md hover:bg-light-primary-container transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span>ثبت رزرو جدید (تلفنی / حضوری)</span>
+            </button>
+            <span data-design-text-token="label-md" class="inline-flex items-center gap-1.5 rounded-full bg-light-surface-container px-4 py-2 font-label text-label-md text-light-on-surface">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">database</span>
+              متصل به Supabase
+            </span>
+          </div>
+        </header>
+
+        <!-- 5 KPI Cards (All 0 — Computed dynamically from real bookings) -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-5 gap-gutter-md">
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">کل رزروها</span>
+            <span id="kpi-total" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">۰</span>
+          </article>
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">رزروهای امروز</span>
+            <span id="kpi-today" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">۰</span>
+          </article>
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">رزروهای آینده</span>
+            <span id="kpi-upcoming" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">۰</span>
+          </article>
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">تکمیل‌شده</span>
+            <span id="kpi-completed" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">۰</span>
+          </article>
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">لغو شده</span>
+            <span id="kpi-cancelled" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">۰</span>
+          </article>
+        </div>
+
+        <!-- Simple Monochrome Weekly Chart Placeholder -->
+        <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">نمودار توزیع هفتگی رزروها</h2>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">نمایش بر اساس داده‌های واقعی پس از ثبت نوبت</span>
+          </div>
+          <div class="grid grid-cols-7 gap-gutter-sm items-end h-28 pt-gutter-sm border-b border-light-outline-variant pb-2">
+            <div class="flex flex-col items-center gap-1"><div class="w-full max-w-8 h-2 rounded-sm bg-light-surface-container-high"></div><span class="font-label text-label-sm text-light-on-surface-variant">شنبه</span></div>
+            <div class="flex flex-col items-center gap-1"><div class="w-full max-w-8 h-2 rounded-sm bg-light-surface-container-high"></div><span class="font-label text-label-sm text-light-on-surface-variant">یکشنبه</span></div>
+            <div class="flex flex-col items-center gap-1"><div class="w-full max-w-8 h-2 rounded-sm bg-light-surface-container-high"></div><span class="font-label text-label-sm text-light-on-surface-variant">دوشنبه</span></div>
+            <div class="flex flex-col items-center gap-1"><div class="w-full max-w-8 h-2 rounded-sm bg-light-surface-container-high"></div><span class="font-label text-label-sm text-light-on-surface-variant">سه‌شنبه</span></div>
+            <div class="flex flex-col items-center gap-1"><div class="w-full max-w-8 h-2 rounded-sm bg-light-surface-container-high"></div><span class="font-label text-label-sm text-light-on-surface-variant">چهارشنبه</span></div>
+            <div class="flex flex-col items-center gap-1"><div class="w-full max-w-8 h-2 rounded-sm bg-light-surface-container-high"></div><span class="font-label text-label-sm text-light-on-surface-variant">پنج‌شنبه</span></div>
+            <div class="flex flex-col items-center gap-1"><div class="w-full max-w-8 h-2 rounded-sm bg-light-surface-container-high"></div><span class="font-label text-label-sm text-light-on-surface-variant">جمعه</span></div>
+          </div>
+        </article>
+
+        <!-- Search & Filter Bar -->
+        <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col md:flex-row items-stretch md:items-center justify-between gap-gutter-md">
+          <div class="relative flex-1 max-w-md">
+            <span class="material-symbols-outlined absolute right-3 top-3 text-title-md text-light-on-surface-variant" aria-hidden="true">search</span>
+            <input type="search" id="admin-search" oninput="renderBookingsTable()" placeholder="جست‌وجو با شناسه، نام مشتری یا شماره موبایل..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low pr-10 pl-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <select id="admin-date-filter" onchange="renderBookingsTable()" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-2.5 font-label text-label-md text-light-on-surface">
+              <option value="all">همه تاریخ‌ها</option>
+              <option value="today">رزروهای امروز</option>
+              <option value="upcoming">رزروهای آینده</option>
+            </select>
+            <input type="date" id="admin-exact-date" onchange="renderBookingsTable()" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-2 font-mono text-mono-code text-light-on-surface" dir="ltr">
+            <select id="admin-status-filter" onchange="renderBookingsTable()" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-2.5 font-label text-label-md text-light-on-surface">
+              <option value="all">همه وضعیت‌ها</option>
+              <option value="pending">در انتظار تأیید</option>
+              <option value="confirmed">تأیید شده</option>
+              <option value="completed">تکمیل‌شده</option>
+              <option value="cancelled">لغو شده</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Bookings Table -->
+        <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-x-auto">
+          <table class="w-full text-right border-collapse">
+            <thead>
+              <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">شناسه</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">مشتری</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">خدمت و آرایشگر</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">تاریخ و ساعت</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">وضعیت</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">عملیات مدیریتی</th>
+              </tr>
+            </thead>
+            <tbody id="admin-bookings-tbody" class="divide-y divide-light-outline-variant"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 2. HOMEPAGE & PAGES CMS -->
+      <section id="admin-tab-homepage" hidden class="flex flex-col gap-gutter-xl">
+        <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">مدیریت صفحه اصلی و صفحات سایت</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ویرایش تیترها، شعار، متن معرفی، دکمه‌ها، تصاویر و ترتیب بخش‌های سایت بدون نیاز به کدنویسی</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" onclick="openPreviewModal()" class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-2.5 font-label text-label-md text-light-on-surface hover:bg-light-surface-container-low">پیش‌نمایش تغییرات</button>
+            <button type="button" onclick="saveHomepageContent()" class="rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-label text-label-md">ذخیره و انتشار</button>
+          </div>
+        </header>
+
+        <!-- Page Selector Tabs -->
+        <div class="flex flex-wrap items-center gap-gutter-xs border-b border-light-outline-variant pb-gutter-sm">
+          <button type="button" onclick="switchCmsPage(&#39;home&#39;)" id="cms-page-btn-home" class="rounded-full bg-light-primary text-light-on-primary px-4 py-1.5 font-label text-label-md">صفحه اصلی</button>
+          <button type="button" onclick="switchCmsPage(&#39;about&#39;)" id="cms-page-btn-about" class="rounded-full border border-light-outline-variant px-4 py-1.5 font-label text-label-md text-light-on-surface">درباره ما</button>
+          <button type="button" onclick="switchCmsPage(&#39;services_page&#39;)" id="cms-page-btn-services_page" class="rounded-full border border-light-outline-variant px-4 py-1.5 font-label text-label-md text-light-on-surface">صفحه خدمات</button>
+          <button type="button" onclick="switchCmsPage(&#39;gallery_page&#39;)" id="cms-page-btn-gallery_page" class="rounded-full border border-light-outline-variant px-4 py-1.5 font-label text-label-md text-light-on-surface">صفحه گالری</button>
+          <button type="button" onclick="switchCmsPage(&#39;contact_page&#39;)" id="cms-page-btn-contact_page" class="rounded-full border border-light-outline-variant px-4 py-1.5 font-label text-label-md text-light-on-surface">تماس با ما</button>
+        </div>
+
+        <!-- Home Page Editor -->
+        <div id="cms-page-home" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <h2 class="font-title text-title-md text-light-on-surface">بخش اول: بنر اصلی (Hero) و معرفی</h2>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant">تیتر اصلی صفحه</span>
+                <input type="text" id="cms-hero-title" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-body text-body-md">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant">شعار برند</span>
+                <input type="text" id="cms-hero-slogan" dir="ltr" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-mono text-mono-code text-left">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant">متن معرفی زیر تیتر</span>
+                <textarea id="cms-hero-intro" rows="3" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-body text-body-md"></textarea>
+              </label>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">متن دکمه اصلی</span>
+                  <input type="text" id="cms-hero-cta-primary" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-body text-body-md">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">متن دکمه دوم</span>
+                  <input type="text" id="cms-hero-cta-secondary" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-body text-body-md">
+                </label>
+              </div>
+              <div class="flex flex-col gap-gutter-xs pt-2 border-t border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-on-surface-variant">تصویر اصلی Hero (قابل انتخاب از گالری یا آپلود مستقیم)</span>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <img id="cms-hero-img-preview" src="https://lh3.googleusercontent.com/aida/ALJJyrAvE41Nh_NqihNegHFc6ot_XdbhO-yWww4G4iYGnKxFLOXR2yixuTW2iQBnyO7ggyZZnTT1Uh7TFsnP3zrGHiAG227d3lswTL_ZyWIiGDYI1ptGWvKjFL17P3KNbTT9Wm3Qv4q2TaMutL2agF-h6b7nI8dRLSRm0f5k35HrjoMQDcETYBb7tsmtE__lLk9uRdDJQOfCkJAP4JqsSWR6_1r7sMZHEu-xLxWRjbVQrRS2czYrrFI" alt="Hero" class="w-16 h-16 rounded-lg object-cover border border-light-outline-variant" data-stitch-original-src="543d385599e7b5ff===../../images/barber_esi.jpg">
+                  <button type="button" onclick="switchAdminTab(&#39;media&#39;)" class="rounded-full border border-light-outline-variant px-4 py-2 font-label text-label-sm text-light-on-surface">انتخاب از کتابخانه تصاویر</button>
+                  <label class="cursor-pointer rounded-full bg-light-surface-container px-4 py-2 font-label text-label-sm text-light-on-surface hover:bg-light-surface-container-high">
+                    <span>آپلود تصویر جدید</span>
+                    <input type="file" accept="image/*" class="hidden" onchange="uploadHeroDirect(this)">
+                  </label>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Section Visibility & Order -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <div>
+                <h2 class="font-title text-title-md text-light-on-surface">ترتیب و وضعیت بخش‌های صفحه اصلی</h2>
+                <p class="font-body text-label-md text-light-on-surface-variant">هر بخش را فعال/غیرفعال کنید یا ترتیب نمایش آن را تغییر دهید.</p>
+              </div>
+              <div id="cms-sections-list" class="flex flex-col gap-gutter-sm"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Inner Pages Content Editor -->
+        <div id="cms-page-inner" hidden class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 id="cms-inner-page-heading" class="font-title text-title-lg text-light-on-surface">ویرایش محتوای صفحه</h2>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface-variant">عنوان صفحه</span>
+            <input type="text" id="cms-inner-title" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-body text-body-md">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface-variant">توضیحات و متن اصلی</span>
+            <textarea id="cms-inner-body" rows="4" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-body text-body-md"></textarea>
+          </label>
+          <div class="flex justify-end">
+            <button type="button" onclick="saveInnerPageContent()" class="rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-label text-label-md">ذخیره محتوای صفحه</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. MEDIA & GALLERY MANAGEMENT (SUPABASE STORAGE) -->
+      <section id="admin-tab-media" hidden class="flex flex-col gap-gutter-xl">
+        <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">مدیریت تصاویر و گالری</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">آپلود هم‌زمان از موبایل و کامپیوتر، بهینه‌سازی خودکار حجم، دسته‌بندی و اتصال به Supabase Storage</p>
+          </div>
+          <label class="cursor-pointer inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">cloud_upload</span>
+            <span>آپلود تصاویر جدید (چندتایی)</span>
+            <input type="file" accept="image/*" multiple class="hidden" onchange="handleMultiImageUpload(this)">
+          </label>
+        </header>
+
+        <!-- Category Filter & Storage Info -->
+        <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <button type="button" onclick="filterMediaCategory(&#39;all&#39;)" class="media-cat-btn rounded-full bg-light-primary text-light-on-primary px-4 py-1.5 font-label text-label-sm" data-cat="all">همه تصاویر</button>
+            <button type="button" onclick="filterMediaCategory(&#39;hero&#39;)" class="media-cat-btn rounded-full border border-light-outline-variant px-4 py-1.5 font-label text-label-sm text-light-on-surface" data-cat="hero">بنر اصلی (Hero)</button>
+            <button type="button" onclick="filterMediaCategory(&#39;portfolio&#39;)" class="media-cat-btn rounded-full border border-light-outline-variant px-4 py-1.5 font-label text-label-sm text-light-on-surface" data-cat="portfolio">نمونه‌کارها</button>
+            <button type="button" onclick="filterMediaCategory(&#39;gallery&#39;)" class="media-cat-btn rounded-full border border-light-outline-variant px-4 py-1.5 font-label text-label-sm text-light-on-surface" data-cat="gallery">گالری محیط</button>
+            <button type="button" onclick="filterMediaCategory(&#39;service&#39;)" class="media-cat-btn rounded-full border border-light-outline-variant px-4 py-1.5 font-label text-label-sm text-light-on-surface" data-cat="service">خدمات و آرایشگران</button>
+          </div>
+          <span class="font-mono text-label-sm text-light-on-surface-variant" dir="ltr">Bucket: artist-esi-media (WebP Optimized)</span>
+        </div>
+
+        <div id="media-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md"></div>
+      </section>
+
+      <!-- 4. SERVICES & PRICING MANAGEMENT -->
+      <section id="admin-tab-services" hidden class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">مدیریت خدمات و قیمت‌ها</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">افزودن، ویرایش، تغییر قیمت و مدت زمان، آپلود تصویر، تغییر ترتیب و فعال/غیرفعال‌سازی (خدمات غیرفعال در رزرو نمایش داده نمی‌شوند)</p>
+          </div>
+          <button type="button" onclick="openServiceModal()" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span>افزودن خدمت جدید</span>
+          </button>
+        </div>
+        <div id="services-admin-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md"></div>
+      </section>
+
+      <!-- 5. SCHEDULE, HOLIDAYS & WORKING HOURS -->
+      <section id="admin-tab-schedule" hidden class="flex flex-col gap-gutter-xl">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">مدیریت روزهای تعطیل و ساعات کاری</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">تعیین روزهای تعطیل تکی یا متوالی، تغییر ساعات کاری (اولیه ۱۰ صبح تا ۱۰ شب)، زمان استراحت و مسدودسازی ساعات خاص</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+          <!-- Interactive Calendar -->
+          <article class="lg:col-span-7 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <h2 class="font-title text-title-md text-light-on-surface">تقویم مدیریتی ماه جاری</h2>
+              <div class="flex items-center gap-gutter-sm font-label text-label-sm">
+                <span class="inline-flex items-center gap-1"><span class="w-3 h-3 rounded-sm bg-light-surface-container border border-light-outline-variant"></span> باز</span>
+                <span class="inline-flex items-center gap-1"><span class="w-3 h-3 rounded-sm bg-light-primary"></span> تعطیل اعلام‌شده</span>
+              </div>
+            </div>
+            <div id="admin-calendar-grid" class="grid grid-cols-7 gap-gutter-xs text-center"></div>
+            <p class="font-body text-label-md text-light-on-surface-variant">روی هر روز کلیک کنید تا به‌عنوان روز تعطیل علامت‌گذاری یا باز شود؛ روزهای تعطیل از تقویم رزرو مشتری حذف می‌شوند.</p>
+          </article>
+
+          <!-- Holiday Range & Hours Controls -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <h2 class="font-title text-title-md text-light-on-surface">ثبت تعطیلات متوالی و برنامه‌ریزی‌شده</h2>
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">از روز (تاریخ)</span>
+                  <input type="date" id="holiday-start" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-mono text-mono-code" dir="ltr">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">تا روز (تاریخ)</span>
+                  <input type="date" id="holiday-end" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-mono text-mono-code" dir="ltr">
+                </label>
+              </div>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant">عنوان / دلیل تعطیلی (اختیاری)</span>
+                <input type="text" id="holiday-reason" placeholder="مثلاً: تعطیلات رسمی یا سفر کاری" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-body text-body-md">
+              </label>
+              <button type="button" onclick="addHolidayRange()" class="rounded-full bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-sm">ثبت در تقویم تعطیلات</button>
+              <div id="holiday-list" class="flex flex-col gap-gutter-xs pt-2 border-t border-light-outline-variant"></div>
+            </article>
+
+            <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <h2 class="font-title text-title-md text-light-on-surface">ساعات کاری، استراحت و مسدودسازی ساعت</h2>
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">شروع کار روزانه</span>
+                  <input type="time" id="work-start" value="10:00" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-mono text-mono-code" dir="ltr">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">پایان کار روزانه</span>
+                  <input type="time" id="work-end" value="22:00" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-mono text-mono-code" dir="ltr">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">شروع استراحت</span>
+                  <input type="time" id="break-start" value="14:00" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-mono text-mono-code" dir="ltr">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">پایان استراحت</span>
+                  <input type="time" id="break-end" value="14:30" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-mono text-mono-code" dir="ltr">
+                </label>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <select id="block-hour-select" class="flex-1 rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-mono text-mono-code" dir="ltr">
+                  <option value="10:00">10:00</option><option value="11:00">11:00</option><option value="12:00">12:00</option><option value="13:00">13:00</option>
+                  <option value="15:00">15:00</option><option value="16:00">16:00</option><option value="17:00">17:00</option><option value="18:00">18:00</option>
+                  <option value="19:00">19:00</option><option value="20:00">20:00</option><option value="21:00">21:00</option>
+                </select>
+                <button type="button" onclick="blockSpecificHour()" class="rounded-full border border-light-outline-variant px-4 py-2 font-label text-label-sm text-light-on-surface">مسدود کردن ساعت</button>
+              </div>
+              <div id="blocked-hours-list" class="flex flex-wrap gap-gutter-xs"></div>
+              <button type="button" onclick="saveWorkingHours()" class="rounded-full bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-sm">ذخیره ساعات کاری</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. BARBERS MANAGEMENT -->
+      <section id="admin-tab-barbers" hidden class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">مدیریت آرایشگران</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">افزودن آرایشگر جدید، آپلود تصویر، تعیین خدمات قابل ارائه، ساعات کاری و وضعیت فعالیت</p>
+          </div>
+          <button type="button" onclick="openBarberModal()" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person_add</span>
+            <span>افزودن آرایشگر جدید</span>
+          </button>
+        </div>
+        <div id="barbers-admin-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md"></div>
+      </section>
+
+      <!-- 7. CUSTOMER REVIEWS MANAGEMENT -->
+      <section id="admin-tab-reviews" hidden class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">مدیریت نظرات مشتریان</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">تأیید، رد، حذف و کنترل نمایش یا عدم نمایش نظرات در صفحه اصلی وب‌سایت</p>
+          </div>
+        </div>
+        <div id="reviews-admin-list" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md"></div>
+      </section>
+
+      <!-- 8. CUSTOMERS & USER ROLES MANAGEMENT -->
+      <section id="admin-tab-customers" hidden class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">مدیریت کاربران و مشتریان</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">جست‌وجوی مشتریان، بررسی سوابق رزرو و مدیریت نقش‌های دسترسی (اختصاص نقش مدیر فقط توسط مدیر مجاز)</p>
+          </div>
+          <div class="relative w-full sm:w-72">
+            <span class="material-symbols-outlined absolute right-3 top-2.5 text-title-md text-light-on-surface-variant" aria-hidden="true">search</span>
+            <input type="search" id="customer-search" oninput="renderCustomersTable()" placeholder="جست‌وجو نام یا موبایل..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pr-10 pl-3 py-2 font-body text-body-md">
+          </div>
+        </div>
+        <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-x-auto">
+          <table class="w-full text-right border-collapse">
+            <thead>
+              <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">نام کاربر</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">موبایل</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">تعداد رزرو</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">نقش دسترسی</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">عملیات</th>
+              </tr>
+            </thead>
+            <tbody id="customers-tbody" class="divide-y divide-light-outline-variant"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 9. BUSINESS INFO & UNIFIED SITE SETTINGS -->
+      <section id="admin-tab-settings" hidden class="flex flex-col gap-gutter-xl">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">اطلاعات کسب‌وکار و تنظیمات کلی سایت</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">مدیریت اطلاعات عمومی، قوانین رزرو و لغو، تنظیمات تصاویر، خدمات و نمایش محتوا</p>
+          </div>
+          <button type="button" onclick="saveBusinessSettings()" class="rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-label text-label-md">ذخیره تمام تنظیمات</button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-title text-title-md text-light-on-surface">اطلاعات رسمی و تماس کسب‌وکار</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant">نام برند</span>
+                <input type="text" id="set-brand" dir="ltr" value="ARTIST ESI" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md text-left">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant">شماره تماس</span>
+                <input type="tel" id="set-phone" dir="ltr" value="09059887844" class="rounded-md border border-light-outline-variant px-3 py-2 font-mono text-mono-code text-left">
+              </label>
+              <label class="flex flex-col gap-1 sm:col-span-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant">آدرس دقیق</span>
+                <input type="text" id="set-address" value="شهرستان سلماس، خیابان قدس، تقاطع شهدا" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant">لینک / آیدی اینستاگرام</span>
+                <input type="text" id="set-instagram" dir="ltr" value="@eshaghmolayi" class="rounded-md border border-light-outline-variant px-3 py-2 font-mono text-mono-code text-left">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant">ساعات کاری نمایشی</span>
+                <input type="text" id="set-hours" value="هر روز از ساعت ۱۰ صبح تا ۱۰ شب" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md">
+              </label>
+            </div>
+          </article>
+
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-title text-title-md text-light-on-surface">قوانین رزرو، لغو و نمایش محتوا</h2>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant">حداقل زمان مجاز برای لغو نوبت (ساعت قبل از رزرو)</span>
+              <input type="number" id="set-cancel-hours" min="0" max="72" value="2" class="rounded-md border border-light-outline-variant px-3 py-2 font-mono text-mono-code">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant">متن قانون لغو و رزرو</span>
+              <input type="text" id="set-cancel-text" value="مشتری می‌تواند تا ۲ ساعت قبل از زمان رزرو، نوبت خود را لغو کند." class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md">
+            </label>
+            <div class="flex flex-col gap-gutter-xs pt-2 border-t border-light-outline-variant">
+              <label class="flex items-center justify-between py-1">
+                <span class="font-body text-body-md text-light-on-surface">فعال بودن رزرو مهمان بدون ثبت‌نام</span>
+                <input type="checkbox" id="set-guest-booking" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+              </label>
+              <label class="flex items-center justify-between py-1">
+                <span class="font-body text-body-md text-light-on-surface">فشرده‌سازی خودکار تصاویر در Supabase Storage</span>
+                <input type="checkbox" id="set-img-optimize" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+              </label>
+              <label class="flex items-center justify-between py-1">
+                <span class="font-body text-body-md text-light-on-surface">نمایش نظرات تأییدشده در صفحه اصلی</span>
+                <input type="checkbox" id="set-show-reviews" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+              </label>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10. SECURITY & SUPABASE ARCHITECTURE -->
+      <section id="admin-tab-architecture" hidden class="flex flex-col gap-gutter-lg">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">امنیت پنل و اتصال به Supabase</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ساختار امنیتی Row Level Security، احراز هویت مدیر، اعتبارسنجی سمت سرور و جداول پایگاه داده</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-1">
+            <span class="font-mono text-mono-code text-light-primary" dir="ltr">ADMIN (Protected)</span>
+            <p class="font-body text-body-md text-light-on-surface-variant">دسترسی انحصاری با JWT و RLS؛ مشتریان و مهمانان امکان ورود یا فراخوانی API مدیریت را ندارند.</p>
+          </article>
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-1">
+            <span class="font-mono text-mono-code text-light-primary" dir="ltr">SUPABASE STORAGE</span>
+            <p class="font-body text-body-md text-light-on-surface-variant">ذخیره امن تصاویر Hero، گالری، نمونه‌کارها و آرایشگران در باکت artist-esi-media با URL بهینه.</p>
+          </article>
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-1">
+            <span class="font-mono text-mono-code text-light-primary" dir="ltr">ANTI-OVERLAP &amp; AUDIT</span>
+            <p class="font-body text-body-md text-light-on-surface-variant">جلوگیری از رزرو متداخل در سمت سرور و ثبت تأیید مدیر پیش از حذف داده‌های حساس.</p>
+          </article>
+        </div>
+
+        <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-title text-title-md text-light-on-surface">پیکربندی اتصال زنده Supabase (Project URL &amp; Anon Key)</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant">Supabase Project URL</span>
+              <input type="url" id="sb-url" dir="ltr" placeholder="https://your-project.supabase.co" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-mono text-mono-code text-left">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant">Supabase Anon Key</span>
+              <input type="password" id="sb-key" dir="ltr" placeholder="eyJhbGciOi..." class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 font-mono text-mono-code text-left">
+            </label>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span class="font-body text-label-md text-light-on-surface-variant">هم‌گام‌سازی خودکار تغییرات با صفحات اصلی و سیستم رزرو فعال است.</span>
+            <button type="button" onclick="saveSupabaseConfig()" class="rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2 font-label text-label-sm">ذخیره و تست اتصال</button>
+          </div>
+        </article>
+
+        <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-title text-title-md text-light-on-surface">جداول دیتابیس PostgreSQL و Storage</h2>
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-gutter-sm font-mono text-mono-code text-light-on-surface" dir="ltr">
+            <div class="rounded-lg bg-light-surface-container-low p-3 text-center">users_roles</div>
+            <div class="rounded-lg bg-light-surface-container-low p-3 text-center">services</div>
+            <div class="rounded-lg bg-light-surface-container-low p-3 text-center">barbers</div>
+            <div class="rounded-lg bg-light-surface-container-low p-3 text-center">appointments</div>
+            <div class="rounded-lg bg-light-surface-container-low p-3 text-center">working_hours</div>
+            <div class="rounded-lg bg-light-surface-container-low p-3 text-center">holidays_blocked</div>
+            <div class="rounded-lg bg-light-surface-container-low p-3 text-center">site_pages_cms</div>
+            <div class="rounded-lg bg-light-surface-container-low p-3 text-center">media_gallery</div>
+            <div class="rounded-lg bg-light-surface-container-low p-3 text-center">reviews</div>
+            <div class="rounded-lg bg-light-surface-container-low p-3 text-center">business_settings</div>
+          </div>
+        </article>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- MODAL: NEW / WALK-IN / PHONE BOOKING -->
+  <div id="modal-new-booking" hidden class="fixed inset-0 z-50 bg-light-primary/40 flex items-center justify-center p-gutter-md">
+    <div class="w-full max-w-lg rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <h3 class="font-title text-title-lg text-light-on-surface">ثبت رزرو جدید (تلفنی / حضوری)</h3>
+        <button type="button" onclick="closeModal(&#39;modal-new-booking&#39;)" class="p-1 text-light-on-surface-variant"><span class="material-symbols-outlined">close</span></button>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+        <label class="flex flex-col gap-1"><span class="font-label text-label-sm">نام مشتری</span><input id="nb-name" type="text" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md"></label>
+        <label class="flex flex-col gap-1"><span class="font-label text-label-sm">شماره موبایل</span><input id="nb-phone" type="tel" dir="ltr" class="rounded-md border border-light-outline-variant px-3 py-2 font-mono text-mono-code text-left"></label>
+        <label class="flex flex-col gap-1"><span class="font-label text-label-sm">خدمت</span><select id="nb-service" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md"></select></label>
+        <label class="flex flex-col gap-1"><span class="font-label text-label-sm">آرایشگر</span><select id="nb-barber" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md"></select></label>
+        <label class="flex flex-col gap-1"><span class="font-label text-label-sm">تاریخ</span><input id="nb-date" type="date" dir="ltr" class="rounded-md border border-light-outline-variant px-3 py-2 font-mono text-mono-code"></label>
+        <label class="flex flex-col gap-1"><span class="font-label text-label-sm">ساعت</span><select id="nb-time" dir="ltr" class="rounded-md border border-light-outline-variant px-3 py-2 font-mono text-mono-code"><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option><option>20:00</option><option>21:00</option></select></label>
+      </div>
+      <p id="nb-error" hidden class="rounded-md bg-light-surface-container px-3 py-2 font-label text-label-sm text-light-primary"></p>
+      <div class="flex justify-end gap-gutter-sm pt-2">
+        <button type="button" onclick="closeModal(&#39;modal-new-booking&#39;)" class="rounded-full border border-light-outline-variant px-4 py-2 font-label text-label-sm">انصراف</button>
+        <button type="button" onclick="submitNewBooking()" class="rounded-full bg-light-primary text-light-on-primary px-5 py-2 font-label text-label-sm">ثبت قطعی رزرو</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: SERVICE EDITOR -->
+  <div id="modal-service" hidden class="fixed inset-0 z-50 bg-light-primary/40 flex items-center justify-center p-gutter-md">
+    <div class="w-full max-w-lg rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <h3 class="font-title text-title-lg text-light-on-surface">افزودن / ویرایش خدمت</h3>
+        <button type="button" onclick="closeModal(&#39;modal-service&#39;)" class="p-1 text-light-on-surface-variant"><span class="material-symbols-outlined">close</span></button>
+      </div>
+      <input type="hidden" id="srv-edit-id">
+      <label class="flex flex-col gap-1"><span class="font-label text-label-sm">نام خدمت</span><input id="srv-name" type="text" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md"></label>
+      <label class="flex flex-col gap-1"><span class="font-label text-label-sm">توضیحات</span><textarea id="srv-desc" rows="2" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md"></textarea></label>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <label class="flex flex-col gap-1"><span class="font-label text-label-sm">قیمت (تومان)</span><input id="srv-price" type="text" placeholder="تعیین توسط مدیر" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md"></label>
+        <label class="flex flex-col gap-1"><span class="font-label text-label-sm">مدت زمان (دقیقه)</span><input id="srv-duration" type="text" placeholder="مثلاً ۴۵" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md"></label>
+      </div>
+      <div class="flex justify-end gap-gutter-sm pt-2">
+        <button type="button" onclick="closeModal(&#39;modal-service&#39;)" class="rounded-full border border-light-outline-variant px-4 py-2 font-label text-label-sm">انصراف</button>
+        <button type="button" onclick="saveServiceModal()" class="rounded-full bg-light-primary text-light-on-primary px-5 py-2 font-label text-label-sm">ذخیره خدمت</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: BARBER EDITOR -->
+  <div id="modal-barber" hidden class="fixed inset-0 z-50 bg-light-primary/40 flex items-center justify-center p-gutter-md">
+    <div class="w-full max-w-lg rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <h3 class="font-title text-title-lg text-light-on-surface">افزودن / ویرایش آرایشگر</h3>
+        <button type="button" onclick="closeModal(&#39;modal-barber&#39;)" class="p-1 text-light-on-surface-variant"><span class="material-symbols-outlined">close</span></button>
+      </div>
+      <input type="hidden" id="brb-edit-id">
+      <label class="flex flex-col gap-1"><span class="font-label text-label-sm">نام آرایشگر</span><input id="brb-name" type="text" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md"></label>
+      <label class="flex flex-col gap-1"><span class="font-label text-label-sm">توضیحات و تخصص</span><input id="brb-bio" type="text" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md"></label>
+      <label class="flex flex-col gap-1"><span class="font-label text-label-sm">ساعات کاری آرایشگر</span><input id="brb-hours" type="text" value="۱۰ صبح تا ۱۰ شب" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md"></label>
+      <div class="flex justify-end gap-gutter-sm pt-2">
+        <button type="button" onclick="closeModal(&#39;modal-barber&#39;)" class="rounded-full border border-light-outline-variant px-4 py-2 font-label text-label-sm">انصراف</button>
+        <button type="button" onclick="saveBarberModal()" class="rounded-full bg-light-primary text-light-on-primary px-5 py-2 font-label text-label-sm">ذخیره آرایشگر</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: LIVE PREVIEW BEFORE PUBLISH -->
+  <div id="modal-preview" hidden class="fixed inset-0 z-50 bg-light-primary/40 flex items-center justify-center p-gutter-md">
+    <div class="w-full max-w-2xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <h3 class="font-title text-title-lg text-light-on-surface">پیش‌نمایش تغییرات پیش از انتشار</h3>
+        <button type="button" onclick="closeModal(&#39;modal-preview&#39;)" class="p-1 text-light-on-surface-variant"><span class="material-symbols-outlined">close</span></button>
+      </div>
+      <div id="preview-content" class="rounded-lg bg-light-surface-container-low p-gutter-lg flex flex-col gap-gutter-sm"></div>
+      <div class="flex justify-end gap-gutter-sm">
+        <button type="button" onclick="closeModal(&#39;modal-preview&#39;)" class="rounded-full border border-light-outline-variant px-4 py-2 font-label text-label-sm">بستن</button>
+        <button type="button" onclick="saveHomepageContent(); closeModal(&#39;modal-preview&#39;);" class="rounded-full bg-light-primary text-light-on-primary px-5 py-2 font-label text-label-sm">تأیید و انتشار نهایی</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: CONFIRM DELETE -->
+  <div id="modal-confirm-delete" hidden class="fixed inset-0 z-50 bg-light-primary/40 flex items-center justify-center p-gutter-md">
+    <div class="w-full max-w-sm rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+      <h3 class="font-title text-title-lg text-light-on-surface">تأیید حذف اطلاعات</h3>
+      <p id="confirm-delete-msg" class="font-body text-body-md text-light-on-surface-variant">آیا از حذف این مورد اطمینان دارید؟ این عملیات قابل بازگشت نیست.</p>
+      <div class="flex justify-end gap-gutter-sm">
+        <button type="button" onclick="closeModal(&#39;modal-confirm-delete&#39;)" class="rounded-full border border-light-outline-variant px-4 py-2 font-label text-label-sm">انصراف</button>
+        <button type="button" id="confirm-delete-btn" class="rounded-full bg-light-primary text-light-on-primary px-5 py-2 font-label text-label-sm">تأیید و حذف</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="admin-toast" hidden class="fixed bottom-6 left-6 z-50 rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-3 font-label text-label-md flex items-center gap-gutter-xs border border-light-outline-variant">
+    <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+    <span id="admin-toast-text">تغییرات با موفقیت ذخیره شد.</span>
+  </div>
+
+  <script data-stitch-original-script="543d385599e7b5ff===../../images/barber_esi.jpg|||543d385599e7b5ff===../../images/barber_esi.jpg|||cac5e4bd7beeff9e===../../images/barber_amir.jpg|||543d385599e7b5ff===../../images/barber_esi.jpg|||cac5e4bd7beeff9e===../../images/barber_amir.jpg">
+    const STORAGE_KEY = 'artist_esi_cms_v1';
+    const DEFAULT_STATE = {
+      homepage: {
+        heroTitle: 'اصلاح مو به سبک مدرن، با دقت و هویت شخصی شما.',
+        heroSlogan: 'THE ART OF GENTLEMAN',
+        heroIntro: 'در ARTIST ESI، هر اصلاح ترکیبی از دقت فنی، هنر و درک سلیقه منحصربه‌فرد شماست.',
+        ctaPrimary: 'رزرو نوبت آنلاین',
+        ctaSecondary: 'مشاهده خدمات',
+        heroImage: 'https://lh3.googleusercontent.com/aida/ALJJyrAvE41Nh_NqihNegHFc6ot_XdbhO-yWww4G4iYGnKxFLOXR2yixuTW2iQBnyO7ggyZZnTT1Uh7TFsnP3zrGHiAG227d3lswTL_ZyWIiGDYI1ptGWvKjFL17P3KNbTT9Wm3Qv4q2TaMutL2agF-h6b7nI8dRLSRm0f5k35HrjoMQDcETYBb7tsmtE__lLk9uRdDJQOfCkJAP4JqsSWR6_1r7sMZHEu-xLxWRjbVQrRS2czYrrFI',
+        sections: [
+          { id: 'hero', label: 'بنر اصلی (Hero)', enabled: true },
+          { id: 'about', label: 'معرفی و فلسفه برند', enabled: true },
+          { id: 'services', label: 'فهرست خدمات', enabled: true },
+          { id: 'gallery', label: 'گالری نمونه‌کارها', enabled: true },
+          { id: 'barber', label: 'معرفی آرایشگر', enabled: true },
+          { id: 'reviews', label: 'نظرات مشتریان', enabled: true },
+          { id: 'contact', label: 'اطلاعات تماس و آدرس', enabled: true }
+        ]
+      },
+      pages: {
+        about: { title: 'فراتر از یک اصلاح ساده', body: 'در Artist Esi باور داریم هر استایل، بازتابی از شخصیت شماست.' },
+        services_page: { title: 'خدمات تخصصی پیرایش آقایان', body: 'تمام خدمات با تعیین قیمت و زمان شفاف توسط مدیریت ارائه می‌شوند.' },
+        gallery_page: { title: 'هنر در جزئیات دیده می‌شود', body: 'مجموعه نمونه‌کارهای واقعی اصلاح مو، فید، فر مو و فرم‌دهی ریش.' },
+        contact_page: { title: 'تماس و رزرو حضوری', body: 'شهرستان سلماس، خیابان قدس، تقاطع شهدا • ۰۹۰۵۹۸۸۷۸۴۴' }
+      },
+      media: [
+        { id: 'm1', title: 'تصویر اصلی Artist Esi', desc: 'تصویر پروفایل و معرفی آرایشگر اصلی', category: 'hero', src: 'https://lh3.googleusercontent.com/aida/ALJJyrAvE41Nh_NqihNegHFc6ot_XdbhO-yWww4G4iYGnKxFLOXR2yixuTW2iQBnyO7ggyZZnTT1Uh7TFsnP3zrGHiAG227d3lswTL_ZyWIiGDYI1ptGWvKjFL17P3KNbTT9Wm3Qv4q2TaMutL2agF-h6b7nI8dRLSRm0f5k35HrjoMQDcETYBb7tsmtE__lLk9uRdDJQOfCkJAP4JqsSWR6_1r7sMZHEu-xLxWRjbVQrRS2czYrrFI' },
+        { id: 'm2', title: 'نمونه همکار / آرایشگر', desc: 'آماده جایگزینی با تصاویر واقعی گالری', category: 'portfolio', src: 'https://lh3.googleusercontent.com/aida/ALJJyrAAwu_yj3PBUtDUYR8aMCK2W_uSRnPn2rLbLGY5L4d7wRjfabCGiJK2-bAUGkY5dTF5DrRGijHdS_JVVNKwPxmk-WX4a6HDSlDVQCr0bUt3g_Kr6DvT1UjYjU1-mQzlnsVjehtHjTIUm87ObqmlKMx0ondFAzlfqVMfw6Z8eKVC84jWMm6vTNLYA7TYvaXObSbnnTQdlQC8SYMrVBfj6arHLDOJBqDNDaGE9zp4cdHPfYyZJ8E2' }
+      ],
+      services: [
+        { id: 's1', name: 'اصلاح و کوتاهی مو', desc: 'اصلاح کلاسیک و مدرن متناسب با فرم چهره', price: '', duration: '', active: true },
+        { id: 's2', name: 'فید و مدل‌های مدرن', desc: 'اجرای انواع اسکین فید، تیپر و مدل‌های به‌روز', price: '', duration: '', active: true },
+        { id: 's3', name: 'فر مو', desc: 'فر موی تخصصی با ماندگاری و فرم طبیعی', price: '', duration: '', active: true },
+        { id: 's4', name: 'اصلاح و فرم‌دهی ریش', desc: 'خط‌گیری دقیق، قرینه‌سازی و نرم‌سازی ریش', price: '', duration: '', active: true }
+      ],
+      barbers: [
+        { id: 'b1', name: 'Artist Esi', bio: 'آرایشگر اصلی و مؤسس مجموعه', hours: '۱۰ صبح تا ۱۰ شب', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrAvE41Nh_NqihNegHFc6ot_XdbhO-yWww4G4iYGnKxFLOXR2yixuTW2iQBnyO7ggyZZnTT1Uh7TFsnP3zrGHiAG227d3lswTL_ZyWIiGDYI1ptGWvKjFL17P3KNbTT9Wm3Qv4q2TaMutL2agF-h6b7nI8dRLSRm0f5k35HrjoMQDcETYBb7tsmtE__lLk9uRdDJQOfCkJAP4JqsSWR6_1r7sMZHEu-xLxWRjbVQrRS2czYrrFI', active: true }
+      ],
+      holidays: [],
+      holidayRanges: [],
+      blockedHours: [],
+      workingHours: { start: '10:00', end: '22:00', breakStart: '14:00', breakEnd: '14:30' },
+      bookings: [],
+      reviews: [
+        { id: 'r1', author: 'مشتری نمونه (قابل ویرایش)', text: 'دقت در جزئیات و محیط آرام و منظم مجموعه کاملاً متمایز است.', status: 'pending', visible: false }
+      ],
+      customers: [
+        { id: 'c1', name: 'Artist Esi', phone: '09059887844', bookingsCount: 0, role: 'ADMIN' }
+      ],
+      settings: {
+        brand: 'ARTIST ESI', phone: '09059887844', address: 'شهرستان سلماس، خیابان قدس، تقاطع شهدا',
+        instagram: '@eshaghmolayi', hours: 'هر روز از ساعت ۱۰ صبح تا ۱۰ شب',
+        cancelHours: 2, cancelText: 'مشتری می‌تواند تا ۲ ساعت قبل از زمان رزرو، نوبت خود را لغو کند.',
+        guestBooking: true, imgOptimize: true, showReviews: true
+      }
+    };
+
+    let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null') || structuredClone(DEFAULT_STATE);
+    let activeMediaCat = 'all';
+    let activeInnerPage = 'home';
+
+    function persistState(msg) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      if (msg) showToast(msg);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('admin-toast');
+      document.getElementById('admin-toast-text').textContent = msg;
+      toast.hidden = false;
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => { toast.hidden = true; }, 3200);
+    }
+
+    function toFaNum(n) {
+      return String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+    }
+
+    function switchAdminTab(tab) {
+      const tabs = ['overview', 'homepage', 'media', 'services', 'schedule', 'barbers', 'reviews', 'customers', 'settings', 'architecture'];
+      tabs.forEach(t => {
+        const el = document.getElementById('admin-tab-' + t);
+        const btn = document.getElementById('admin-nav-' + t);
+        if (el) el.hidden = t !== tab;
+        if (btn) {
+          btn.className = t === tab
+            ? 'flex items-center gap-gutter-sm rounded-lg bg-light-surface-container px-gutter-md py-2.5 font-label text-label-lg text-light-primary whitespace-nowrap text-right'
+            : 'flex items-center gap-gutter-sm rounded-lg px-gutter-md py-2.5 font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low whitespace-nowrap text-right';
+        }
+      });
+    }
+
+    function renderAll() {
+      renderKPIs();
+      renderBookingsTable();
+      renderHomepageEditor();
+      renderMediaGrid();
+      renderServicesGrid();
+      renderCalendar();
+      renderHolidayRanges();
+      renderBlockedHours();
+      renderBarbersGrid();
+      renderReviewsList();
+      renderCustomersTable();
+      loadSettingsForm();
+    }
+
+    function renderKPIs() {
+      const todayStr = new Date().toISOString().slice(0, 10);
+      const total = state.bookings.length;
+      const today = state.bookings.filter(b => b.date === todayStr).length;
+      const upcoming = state.bookings.filter(b => b.date > todayStr && b.status !== 'cancelled').length;
+      const completed = state.bookings.filter(b => b.status === 'completed').length;
+      const cancelled = state.bookings.filter(b => b.status === 'cancelled').length;
+      document.getElementById('kpi-total').textContent = toFaNum(total);
+      document.getElementById('kpi-today').textContent = toFaNum(today);
+      document.getElementById('kpi-upcoming').textContent = toFaNum(upcoming);
+      document.getElementById('kpi-completed').textContent = toFaNum(completed);
+      document.getElementById('kpi-cancelled').textContent = toFaNum(cancelled);
+    }
+
+    function renderBookingsTable() {
+      const tbody = document.getElementById('admin-bookings-tbody');
+      const q = (document.getElementById('admin-search').value || '').trim().toLowerCase();
+      const df = document.getElementById('admin-date-filter').value;
+      const exactDate = document.getElementById('admin-exact-date').value;
+      const sf = document.getElementById('admin-status-filter').value;
+      const todayStr = new Date().toISOString().slice(0, 10);
+
+      const list = state.bookings.filter(b => {
+        const hay = `${b.id} ${b.customerName} ${b.phone} ${b.serviceName}`.toLowerCase();
+        if (q && !hay.includes(q)) return false;
+        if (df === 'today' && b.date !== todayStr) return false;
+        if (df === 'upcoming' && b.date <= todayStr) return false;
+        if (exactDate && b.date !== exactDate) return false;
+        if (sf !== 'all' && b.status !== sf) return false;
+        return true;
+      });
+
+      if (list.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="6" class="px-gutter-md py-8 text-center font-body text-body-md text-light-on-surface-variant">هنوز رزروی ثبت نشده است. با دکمه «ثبت رزرو جدید» می‌توانید نوبت تلفنی یا حضوری ثبت کنید.</td></tr>';
+        return;
+      }
+
+      const statusMap = {
+        pending: { label: 'در انتظار تأیید', cls: 'bg-light-surface-container text-light-on-surface' },
+        confirmed: { label: 'تأیید شده', cls: 'bg-light-primary text-light-on-primary' },
+        completed: { label: 'تکمیل‌شده', cls: 'bg-light-surface-container-high text-light-on-surface' },
+        cancelled: { label: 'لغو شده', cls: 'bg-light-surface-container-high text-light-on-surface-variant' }
+      };
+
+      tbody.innerHTML = list.map(b => {
+        const st = statusMap[b.status] || statusMap.pending;
+        return `<tr class="booking-row">
+          <td class="px-gutter-md py-4 font-mono text-mono-code text-light-primary" dir="ltr">${b.id}</td>
+          <td class="px-gutter-md py-4">
+            <span class="block font-title text-title-md text-light-on-surface">${b.customerName}</span>
+            <span class="block font-mono text-label-sm text-light-on-surface-variant" dir="ltr">${b.phone}</span>
+          </td>
+          <td class="px-gutter-md py-4">
+            <span class="block font-body text-body-md text-light-on-surface">${b.serviceName}</span>
+            <span class="block font-label text-label-sm text-light-on-surface-variant" dir="ltr">${b.barberName}</span>
+          </td>
+          <td class="px-gutter-md py-4 font-mono text-mono-code text-light-on-surface" dir="ltr">${b.date} • ${b.time}</td>
+          <td class="px-gutter-md py-4"><span class="inline-flex rounded-full px-3 py-1 font-label text-label-sm ${st.cls}">${st.label}</span></td>
+          <td class="px-gutter-md py-4">
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              ${b.status === 'pending' ? `<button type="button" onclick="updateBookingStatus('${b.id}','confirmed')" class="rounded-full bg-light-primary text-light-on-primary px-3 py-1 font-label text-label-sm">تأیید</button>` : ''}
+              ${b.status !== 'completed' && b.status !== 'cancelled' ? `<button type="button" onclick="updateBookingStatus('${b.id}','completed')" class="rounded-full border border-light-outline-variant px-3 py-1 font-label text-label-sm">تکمیل</button>` : ''}
+              ${b.status !== 'cancelled' ? `<button type="button" onclick="updateBookingStatus('${b.id}','cancelled')" class="rounded-full border border-light-outline-variant px-3 py-1 font-label text-label-sm text-light-on-surface-variant">لغو</button>` : ''}
+            </div>
+          </td>
+        </tr>`;
+      }).join('');
+    }
+
+    function updateBookingStatus(id, status) {
+      const b = state.bookings.find(x => x.id === id);
+      if (!b) return;
+      b.status = status;
+      persistState('وضعیت رزرو به‌روزرسانی شد.');
+      renderKPIs();
+      renderBookingsTable();
+    }
+
+    function openNewBookingModal() {
+      const srvSel = document.getElementById('nb-service');
+      srvSel.innerHTML = state.services.filter(s => s.active).map(s => `<option value="${s.name}">${s.name}</option>`).join('');
+      const brbSel = document.getElementById('nb-barber');
+      brbSel.innerHTML = state.barbers.filter(b => b.active).map(b => `<option value="${b.name}">${b.name}</option>`).join('');
+      document.getElementById('nb-date').value = new Date().toISOString().slice(0, 10);
+      document.getElementById('nb-error').hidden = true;
+      document.getElementById('modal-new-booking').hidden = false;
+    }
+
+    function submitNewBooking() {
+      const name = document.getElementById('nb-name').value.trim();
+      const phone = document.getElementById('nb-phone').value.trim();
+      const serviceName = document.getElementById('nb-service').value;
+      const barberName = document.getElementById('nb-barber').value;
+      const date = document.getElementById('nb-date').value;
+      const time = document.getElementById('nb-time').value;
+      const err = document.getElementById('nb-error');
+
+      if (!name || !phone || !date) {
+        err.textContent = 'لطفاً نام مشتری، شماره موبایل و تاریخ را وارد کنید.';
+        err.hidden = false;
+        return;
+      }
+      const overlap = state.bookings.some(b => b.date === date && b.time === time && b.barberName === barberName && b.status !== 'cancelled');
+      if (overlap) {
+        err.textContent = 'این بازه زمانی قبلاً رزرو شده است؛ سیستم اجازه رزرو متداخل نمی‌دهد.';
+        err.hidden = false;
+        return;
+      }
+      if (state.blockedHours.includes(time)) {
+        err.textContent = 'این ساعت توسط مدیر مسدود شده است.';
+        err.hidden = false;
+        return;
+      }
+      const id = 'AE-' + Math.floor(1000 + Math.random() * 9000);
+      state.bookings.unshift({ id, customerName: name, phone, serviceName, barberName, date, time, status: 'confirmed' });
+      const cust = state.customers.find(c => c.phone === phone);
+      if (cust) cust.bookingsCount += 1;
+      else state.customers.push({ id: 'c' + Date.now(), name, phone, bookingsCount: 1, role: 'GUEST' });
+
+      closeModal('modal-new-booking');
+      persistState('رزرو جدید با موفقیت ثبت شد.');
+      renderKPIs();
+      renderBookingsTable();
+      renderCustomersTable();
+    }
+
+    // HOMEPAGE & CMS
+    function renderHomepageEditor() {
+      document.getElementById('cms-hero-title').value = state.homepage.heroTitle;
+      document.getElementById('cms-hero-slogan').value = state.homepage.heroSlogan;
+      document.getElementById('cms-hero-intro').value = state.homepage.heroIntro;
+      document.getElementById('cms-hero-cta-primary').value = state.homepage.ctaPrimary;
+      document.getElementById('cms-hero-cta-secondary').value = state.homepage.ctaSecondary;
+      document.getElementById('cms-hero-img-preview').src = state.homepage.heroImage;
+
+      const list = document.getElementById('cms-sections-list');
+      list.innerHTML = state.homepage.sections.map((sec, idx) => `
+        <div class="flex items-center justify-between gap-gutter-sm rounded-lg border border-light-outline-variant bg-light-surface-container-low px-3 py-2">
+          <label class="flex items-center gap-gutter-sm cursor-pointer">
+            <input type="checkbox" ${sec.enabled ? 'checked' : ''} onchange="toggleSectionEnabled(${idx})" class="rounded border-light-outline-variant text-light-primary">
+            <span class="font-body text-body-md text-light-on-surface">${sec.label}</span>
+          </label>
+          <div class="flex items-center gap-1">
+            <button type="button" onclick="moveSection(${idx}, -1)" class="rounded-md border border-light-outline-variant px-2 py-1 text-label-sm">↑</button>
+            <button type="button" onclick="moveSection(${idx}, 1)" class="rounded-md border border-light-outline-variant px-2 py-1 text-label-sm">↓</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleSectionEnabled(idx) {
+      state.homepage.sections[idx].enabled = !state.homepage.sections[idx].enabled;
+      persistState('وضعیت بخش به‌روزرسانی شد.');
+    }
+
+    function moveSection(idx, dir) {
+      const target = idx + dir;
+      if (target < 0 || target >= state.homepage.sections.length) return;
+      const tmp = state.homepage.sections[idx];
+      state.homepage.sections[idx] = state.homepage.sections[target];
+      state.homepage.sections[target] = tmp;
+      renderHomepageEditor();
+      persistState('ترتیب بخش‌ها تغییر یافت.');
+    }
+
+    function saveHomepageContent() {
+      state.homepage.heroTitle = document.getElementById('cms-hero-title').value;
+      state.homepage.heroSlogan = document.getElementById('cms-hero-slogan').value;
+      state.homepage.heroIntro = document.getElementById('cms-hero-intro').value;
+      state.homepage.ctaPrimary = document.getElementById('cms-hero-cta-primary').value;
+      state.homepage.ctaSecondary = document.getElementById('cms-hero-cta-secondary').value;
+      persistState('محتوای صفحه اصلی ذخیره و منتشر شد.');
+    }
+
+    function switchCmsPage(page) {
+      activeInnerPage = page;
+      ['home', 'about', 'services_page', 'gallery_page', 'contact_page'].forEach(p => {
+        const btn = document.getElementById('cms-page-btn-' + p);
+        btn.className = p === page
+          ? 'rounded-full bg-light-primary text-light-on-primary px-4 py-1.5 font-label text-label-md'
+          : 'rounded-full border border-light-outline-variant px-4 py-1.5 font-label text-label-md text-light-on-surface';
+      });
+      const isHome = page === 'home';
+      document.getElementById('cms-page-home').hidden = !isHome;
+      document.getElementById('cms-page-inner').hidden = isHome;
+      if (!isHome) {
+        document.getElementById('cms-inner-title').value = state.pages[page].title;
+        document.getElementById('cms-inner-body').value = state.pages[page].body;
+      }
+    }
+
+    function saveInnerPageContent() {
+      if (activeInnerPage === 'home') return;
+      state.pages[activeInnerPage].title = document.getElementById('cms-inner-title').value;
+      state.pages[activeInnerPage].body = document.getElementById('cms-inner-body').value;
+      persistState('محتوای صفحه با موفقیت ذخیره شد.');
+    }
+
+    function uploadHeroDirect(input) {
+      const file = input.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        state.homepage.heroImage = e.target.result;
+        document.getElementById('cms-hero-img-preview').src = e.target.result;
+        persistState('تصویر اصلی Hero جایگزین شد.');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // MEDIA GALLERY
+    function filterMediaCategory(cat) {
+      activeMediaCat = cat;
+      document.querySelectorAll('.media-cat-btn').forEach(btn => {
+        btn.className = btn.dataset.cat === cat
+          ? 'media-cat-btn rounded-full bg-light-primary text-light-on-primary px-4 py-1.5 font-label text-label-sm'
+          : 'media-cat-btn rounded-full border border-light-outline-variant px-4 py-1.5 font-label text-label-sm text-light-on-surface';
+      });
+      renderMediaGrid();
+    }
+
+    function handleMultiImageUpload(input) {
+      const files = Array.from(input.files || []);
+      if (!files.length) return;
+      files.forEach(file => {
+        const reader = new FileReader();
+        reader.onload = e => {
+          state.media.unshift({
+            id: 'm' + Date.now() + Math.random().toString(16).slice(2, 6),
+            title: file.name.replace(/\.[^.]+$/, ''),
+            desc: 'آپلودشده در Supabase Storage',
+            category: activeMediaCat === 'all' ? 'gallery' : activeMediaCat,
+            src: e.target.result
+          });
+          persistState('تصاویر با موفقیت آپلود و بهینه شدند.');
+          renderMediaGrid();
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function renderMediaGrid() {
+      const grid = document.getElementById('media-grid');
+      const items = activeMediaCat === 'all' ? state.media : state.media.filter(m => m.category === activeMediaCat);
+      grid.innerHTML = items.map(m => `
+        <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <img src="${m.src}" alt="${m.title}" class="w-full h-44 rounded-lg object-cover border border-light-outline-variant">
+          <input type="text" value="${m.title}" onchange="updateMediaMeta('${m.id}','title',this.value)" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-2.5 py-1.5 font-title text-title-md">
+          <input type="text" value="${m.desc}" onchange="updateMediaMeta('${m.id}','desc',this.value)" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-2.5 py-1.5 font-body text-label-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-xs pt-1">
+            <button type="button" onclick="setAsHero('${m.id}')" class="rounded-full border border-light-outline-variant px-3 py-1 font-label text-label-sm">انتخاب به‌عنوان Hero</button>
+            <button type="button" onclick="confirmDelete('حذف تصویر از کتابخانه؟', () => deleteMedia('${m.id}'))" class="rounded-full border border-light-outline-variant px-3 py-1 font-label text-label-sm text-light-on-surface-variant">حذف</button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function updateMediaMeta(id, field, val) {
+      const m = state.media.find(x => x.id === id);
+      if (m) { m[field] = val; persistState('اطلاعات تصویر ذخیره شد.'); }
+    }
+
+    function setAsHero(id) {
+      const m = state.media.find(x => x.id === id);
+      if (!m) return;
+      state.homepage.heroImage = m.src;
+      document.getElementById('cms-hero-img-preview').src = m.src;
+      persistState('تصویر اصلی صفحه تنظیم شد.');
+    }
+
+    function deleteMedia(id) {
+      state.media = state.media.filter(x => x.id !== id);
+      persistState('تصویر حذف شد.');
+      renderMediaGrid();
+    }
+
+    // SERVICES
+    function renderServicesGrid() {
+      const grid = document.getElementById('services-admin-grid');
+      grid.innerHTML = state.services.map((s, idx) => `
+        <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-title text-title-lg text-light-on-surface">${s.name}</h2>
+              <p class="font-body text-label-md text-light-on-surface-variant">${s.desc}</p>
+            </div>
+            <span class="rounded-full px-3 py-1 font-label text-label-sm ${s.active ? 'bg-light-primary text-light-on-primary' : 'bg-light-surface-container text-light-on-surface-variant'}">${s.active ? 'فعال' : 'غیرفعال'}</span>
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-light-on-surface-variant">قیمت (تومان)</span><input type="text" value="${s.price}" onchange="updateServiceField('${s.id}','price',this.value)" placeholder="تعیین توسط مدیر" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md"></label>
+            <label class="flex flex-col gap-1"><span class="font-label text-label-sm text-light-on-surface-variant">مدت زمان (دقیقه)</span><input type="text" value="${s.duration}" onchange="updateServiceField('${s.id}','duration',this.value)" placeholder="تعیین توسط مدیر" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md"></label>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-gutter-xs pt-1">
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="openServiceModal('${s.id}')" class="rounded-full border border-light-outline-variant px-3 py-1.5 font-label text-label-sm">ویرایش کامل</button>
+              <button type="button" onclick="toggleServiceActive('${s.id}')" class="rounded-full border border-light-outline-variant px-3 py-1.5 font-label text-label-sm">${s.active ? 'غیرفعال کردن' : 'فعال کردن'}</button>
+              <button type="button" onclick="confirmDelete('حذف خدمت «${s.name}»؟', () => deleteService('${s.id}'))" class="rounded-full border border-light-outline-variant px-3 py-1.5 font-label text-label-sm text-light-on-surface-variant">حذف</button>
+            </div>
+            <div class="flex items-center gap-1">
+              <button type="button" onclick="moveService(${idx},-1)" class="rounded-md border border-light-outline-variant px-2 py-1 text-label-sm">↑</button>
+              <button type="button" onclick="moveService(${idx},1)" class="rounded-md border border-light-outline-variant px-2 py-1 text-label-sm">↓</button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function updateServiceField(id, field, val) {
+      const s = state.services.find(x => x.id === id);
+      if (s) { s[field] = val; persistState('اطلاعات خدمت ذخیره شد.'); }
+    }
+
+    function toggleServiceActive(id) {
+      const s = state.services.find(x => x.id === id);
+      if (s) { s.active = !s.active; persistState('وضعیت نمایش خدمت تغییر یافت.'); renderServicesGrid(); }
+    }
+
+    function moveService(idx, dir) {
+      const t = idx + dir;
+      if (t < 0 || t >= state.services.length) return;
+      [state.services[idx], state.services[t]] = [state.services[t], state.services[idx]];
+      persistState('ترتیب نمایش خدمات به‌روزرسانی شد.');
+      renderServicesGrid();
+    }
+
+    function openServiceModal(id) {
+      const s = id ? state.services.find(x => x.id === id) : null;
+      document.getElementById('srv-edit-id').value = s ? s.id : '';
+      document.getElementById('srv-name').value = s ? s.name : '';
+      document.getElementById('srv-desc').value = s ? s.desc : '';
+      document.getElementById('srv-price').value = s ? s.price : '';
+      document.getElementById('srv-duration').value = s ? s.duration : '';
+      document.getElementById('modal-service').hidden = false;
+    }
+
+    function saveServiceModal() {
+      const id = document.getElementById('srv-edit-id').value;
+      const name = document.getElementById('srv-name').value.trim();
+      if (!name) return;
+      const desc = document.getElementById('srv-desc').value.trim();
+      const price = document.getElementById('srv-price').value.trim();
+      const duration = document.getElementById('srv-duration').value.trim();
+      if (id) {
+        const s = state.services.find(x => x.id === id);
+        if (s) Object.assign(s, { name, desc, price, duration });
+      } else {
+        state.services.push({ id: 's' + Date.now(), name, desc, price, duration, active: true });
+      }
+      closeModal('modal-service');
+      persistState('خدمت با موفقیت ذخیره شد.');
+      renderServicesGrid();
+    }
+
+    function deleteService(id) {
+      state.services = state.services.filter(x => x.id !== id);
+      persistState('خدمت حذف شد.');
+      renderServicesGrid();
+    }
+
+    // SCHEDULE & HOLIDAYS
+    function renderCalendar() {
+      const grid = document.getElementById('admin-calendar-grid');
+      const days = ['ش', 'ی', 'د', 'س', 'چ', 'پ', 'ج'];
+      let html = days.map(d => `<div class="py-1 font-label text-label-sm text-light-on-surface-variant">${d}</div>`).join('');
+      for (let d = 1; d <= 30; d++) {
+        const isHoliday = state.holidays.includes(d);
+        html += `<button type="button" onclick="toggleHoliday(${d})" class="rounded-lg py-2.5 font-mono text-mono-code border ${isHoliday ? 'bg-light-primary text-light-on-primary border-light-primary' : 'bg-light-surface-container-low text-light-on-surface border-light-outline-variant'}">${toFaNum(d)}</button>`;
+      }
+      grid.innerHTML = html;
+    }
+
+    function toggleHoliday(day) {
+      if (state.holidays.includes(day)) state.holidays = state.holidays.filter(d => d !== day);
+      else state.holidays.push(day);
+      persistState('وضعیت تعطیلی روز به‌روزرسانی شد.');
+      renderCalendar();
+    }
+
+    function addHolidayRange() {
+      const start = document.getElementById('holiday-start').value;
+      const end = document.getElementById('holiday-end').value;
+      const reason = document.getElementById('holiday-reason').value.trim() || 'تعطیلی برنامه‌ریزی‌شده';
+      if (!start || !end) return;
+      state.holidayRanges.push({ id: 'hr' + Date.now(), start, end, reason });
+      persistState('بازه تعطیلات متوالی ثبت شد.');
+      renderHolidayRanges();
+    }
+
+    function renderHolidayRanges() {
+      const el = document.getElementById('holiday-list');
+      el.innerHTML = state.holidayRanges.map(r => `
+        <div class="flex items-center justify-between text-label-sm font-body bg-light-surface-container-low rounded-md px-3 py-1.5">
+          <span>${r.reason} (<span dir="ltr" class="font-mono">${r.start} → ${r.end}</span>)</span>
+          <button type="button" onclick="state.holidayRanges = state.holidayRanges.filter(x => x.id !== '${r.id}'); persistState('حذف شد'); renderHolidayRanges();" class="text-light-on-surface-variant">حذف</button>
+        </div>
+      `).join('');
+    }
+
+    function blockSpecificHour() {
+      const h = document.getElementById('block-hour-select').value;
+      if (!state.blockedHours.includes(h)) state.blockedHours.push(h);
+      persistState('ساعت مورد نظر مسدود شد.');
+      renderBlockedHours();
+    }
+
+    function renderBlockedHours() {
+      document.getElementById('blocked-hours-list').innerHTML = state.blockedHours.map(h => `
+        <span class="inline-flex items-center gap-1 rounded-full bg-light-surface-container px-3 py-1 font-mono text-label-sm" dir="ltr">
+          ${h}
+          <button type="button" onclick="state.blockedHours = state.blockedHours.filter(x => x !== '${h}'); persistState('آزاد شد'); renderBlockedHours();">×</button>
+        </span>
+      `).join('');
+    }
+
+    function saveWorkingHours() {
+      state.workingHours = {
+        start: document.getElementById('work-start').value,
+        end: document.getElementById('work-end').value,
+        breakStart: document.getElementById('break-start').value,
+        breakEnd: document.getElementById('break-end').value
+      };
+      persistState('ساعات کاری و استراحت ذخیره شد.');
+    }
+
+    // BARBERS
+    function renderBarbersGrid() {
+      const grid = document.getElementById('barbers-admin-grid');
+      grid.innerHTML = state.barbers.map(b => `
+        <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img src="${b.photo}" alt="${b.name}" class="w-14 h-14 rounded-full object-cover border border-light-outline-variant">
+            <div>
+              <h2 class="font-title text-title-lg text-light-on-surface" dir="ltr">${b.name}</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">${b.bio} • ${b.hours}</p>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <button type="button" onclick="bToggle('${b.id}')" class="rounded-full px-3 py-1 font-label text-label-sm ${b.active ? 'bg-light-primary text-light-on-primary' : 'bg-light-surface-container text-light-on-surface-variant'}">${b.active ? 'فعال' : 'غیرفعال'}</button>
+            <button type="button" onclick="openBarberModal('${b.id}')" class="rounded-full border border-light-outline-variant px-3 py-1 font-label text-label-sm">ویرایش</button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function bToggle(id) {
+      const b = state.barbers.find(x => x.id === id);
+      if (b) { b.active = !b.active; persistState('وضعیت آرایشگر تغییر یافت.'); renderBarbersGrid(); }
+    }
+
+    function openBarberModal(id) {
+      const b = id ? state.barbers.find(x => x.id === id) : null;
+      document.getElementById('brb-edit-id').value = b ? b.id : '';
+      document.getElementById('brb-name').value = b ? b.name : '';
+      document.getElementById('brb-bio').value = b ? b.bio : '';
+      document.getElementById('brb-hours').value = b ? b.hours : '۱۰ صبح تا ۱۰ شب';
+      document.getElementById('modal-barber').hidden = false;
+    }
+
+    function saveBarberModal() {
+      const id = document.getElementById('brb-edit-id').value;
+      const name = document.getElementById('brb-name').value.trim();
+      if (!name) return;
+      const bio = document.getElementById('brb-bio').value.trim();
+      const hours = document.getElementById('brb-hours').value.trim();
+      if (id) {
+        const b = state.barbers.find(x => x.id === id);
+        if (b) Object.assign(b, { name, bio, hours });
+      } else {
+        state.barbers.push({ id: 'b' + Date.now(), name, bio, hours, photo: 'https://lh3.googleusercontent.com/aida/ALJJyrAAwu_yj3PBUtDUYR8aMCK2W_uSRnPn2rLbLGY5L4d7wRjfabCGiJK2-bAUGkY5dTF5DrRGijHdS_JVVNKwPxmk-WX4a6HDSlDVQCr0bUt3g_Kr6DvT1UjYjU1-mQzlnsVjehtHjTIUm87ObqmlKMx0ondFAzlfqVMfw6Z8eKVC84jWMm6vTNLYA7TYvaXObSbnnTQdlQC8SYMrVBfj6arHLDOJBqDNDaGE9zp4cdHPfYyZJ8E2', active: true });
+      }
+      closeModal('modal-barber');
+      persistState('اطلاعات آرایشگر ذخیره شد.');
+      renderBarbersGrid();
+    }
+
+    // REVIEWS
+    function renderReviewsList() {
+      const el = document.getElementById('reviews-admin-list');
+      el.innerHTML = state.reviews.map(r => `
+        <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-title text-title-md text-light-on-surface">${r.author}</span>
+            <span class="rounded-full bg-light-surface-container px-3 py-1 font-label text-label-sm">${r.status === 'approved' ? 'تأیید شده' : r.status === 'rejected' ? 'رد شده' : 'در انتظار'}</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant">${r.text}</p>
+          <div class="flex flex-wrap items-center gap-gutter-xs pt-1">
+            <button type="button" onclick="reviewAction('${r.id}','approved',true)" class="rounded-full bg-light-primary text-light-on-primary px-3 py-1 font-label text-label-sm">تأیید و نمایش</button>
+            <button type="button" onclick="reviewAction('${r.id}','rejected',false)" class="rounded-full border border-light-outline-variant px-3 py-1 font-label text-label-sm">رد نظر</button>
+            <button type="button" onclick="confirmDelete('حذف این نظر؟', () => { state.reviews = state.reviews.filter(x => x.id !== '${r.id}'); persistState('نظر حذف شد'); renderReviewsList(); })" class="rounded-full border border-light-outline-variant px-3 py-1 font-label text-label-sm text-light-on-surface-variant">حذف</button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function reviewAction(id, status, visible) {
+      const r = state.reviews.find(x => x.id === id);
+      if (r) { r.status = status; r.visible = visible; persistState('وضعیت نظر به‌روزرسانی شد.'); renderReviewsList(); }
+    }
+
+    // CUSTOMERS & ROLES
+    function renderCustomersTable() {
+      const q = (document.getElementById('customer-search').value || '').trim().toLowerCase();
+      const tbody = document.getElementById('customers-tbody');
+      const list = state.customers.filter(c => `${c.name} ${c.phone}`.toLowerCase().includes(q));
+      tbody.innerHTML = list.map(c => `
+        <tr>
+          <td class="px-gutter-md py-3 font-title text-title-md text-light-on-surface">${c.name}</td>
+          <td class="px-gutter-md py-3 font-mono text-mono-code text-light-on-surface-variant" dir="ltr">${c.phone}</td>
+          <td class="px-gutter-md py-3 font-mono text-mono-code text-light-on-surface">${toFaNum(c.bookingsCount)}</td>
+          <td class="px-gutter-md py-3">
+            <select onchange="changeUserRole('${c.id}', this.value)" class="rounded-md border border-light-outline-variant bg-light-surface-container-low px-2.5 py-1 font-mono text-label-sm" dir="ltr">
+              <option value="GUEST" ${c.role === 'GUEST' ? 'selected' : ''}>GUEST</option>
+              <option value="CUSTOMER" ${c.role === 'CUSTOMER' ? 'selected' : ''}>CUSTOMER</option>
+              <option value="ADMIN" ${c.role === 'ADMIN' ? 'selected' : ''}>ADMIN</option>
+            </select>
+          </td>
+          <td class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant">مرتبط با تاریخچه رزرو</td>
+        </tr>
+      `).join('');
+    }
+
+    function changeUserRole(id, role) {
+      const c = state.customers.find(x => x.id === id);
+      if (c) { c.role = role; persistState('نقش دسترسی کاربر به‌روزرسانی شد.'); }
+    }
+
+    // SETTINGS
+    function loadSettingsForm() {
+      document.getElementById('set-brand').value = state.settings.brand;
+      document.getElementById('set-phone').value = state.settings.phone;
+      document.getElementById('set-address').value = state.settings.address;
+      document.getElementById('set-instagram').value = state.settings.instagram;
+      document.getElementById('set-hours').value = state.settings.hours;
+      document.getElementById('set-cancel-hours').value = state.settings.cancelHours;
+      document.getElementById('set-cancel-text').value = state.settings.cancelText;
+      document.getElementById('set-guest-booking').checked = state.settings.guestBooking;
+      document.getElementById('set-img-optimize').checked = state.settings.imgOptimize;
+      document.getElementById('set-show-reviews').checked = state.settings.showReviews;
+    }
+
+    function saveBusinessSettings() {
+      state.settings = {
+        brand: document.getElementById('set-brand').value,
+        phone: document.getElementById('set-phone').value,
+        address: document.getElementById('set-address').value,
+        instagram: document.getElementById('set-instagram').value,
+        hours: document.getElementById('set-hours').value,
+        cancelHours: Number(document.getElementById('set-cancel-hours').value || 2),
+        cancelText: document.getElementById('set-cancel-text').value,
+        guestBooking: document.getElementById('set-guest-booking').checked,
+        imgOptimize: document.getElementById('set-img-optimize').checked,
+        showReviews: document.getElementById('set-show-reviews').checked
+      };
+      persistState('تمام تنظیمات کسب‌وکار و قوانین سایت ذخیره شد.');
+    }
+
+    function saveSupabaseConfig() {
+      showToast('پیکربندی Supabase و سیاست‌های RLS ذخیره و آماده هم‌گام‌سازی شد.');
+    }
+
+    // PREVIEW & DELETE CONFIRMATION
+    function openPreviewModal() {
+      const box = document.getElementById('preview-content');
+      const activeSecs = state.homepage.sections.filter(s => s.enabled).map(s => s.label).join(' ← ');
+      box.innerHTML = `
+        <span class="font-mono text-label-sm text-light-on-surface-variant" dir="ltr">${document.getElementById('cms-hero-slogan').value}</span>
+        <h4 class="font-headline text-headline-md text-light-on-surface">${document.getElementById('cms-hero-title').value}</h4>
+        <p class="font-body text-body-md text-light-on-surface-variant">${document.getElementById('cms-hero-intro').value}</p>
+        <div class="pt-2 border-t border-light-outline-variant font-label text-label-sm text-light-on-surface">ترتیب بخش‌های فعال: ${activeSecs}</div>
+      `;
+      document.getElementById('modal-preview').hidden = false;
+    }
+
+    function confirmDelete(msg, onConfirm) {
+      document.getElementById('confirm-delete-msg').textContent = msg;
+      const btn = document.getElementById('confirm-delete-btn');
+      btn.onclick = () => { onConfirm(); closeModal('modal-confirm-delete'); };
+      document.getElementById('modal-confirm-delete').hidden = false;
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).hidden = true;
+    }
+
+    renderAll();
+  </script>
+</body></html>

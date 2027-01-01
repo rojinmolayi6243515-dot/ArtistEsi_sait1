@@ -1,0 +1,447 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پنل اختصاصی مشتری — ARTIST ESI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d1567db09d7bf783===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#111111',
+        'success': '#111111',
+        'on-success': '#FFFFFF',
+        'success-container': '#F2F2F2',
+        'on-success-container': '#111111',
+        'warning': '#555555',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#EBEBEB',
+        'on-warning-container': '#111111',
+        'light-primary': '#111111',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#262626',
+        'light-on-primary-container': '#F5F5F5',
+        'light-secondary': '#595959',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E5E5E5',
+        'light-on-secondary-container': '#111111',
+        'light-tertiary': '#333333',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#EAEAEA',
+        'light-on-tertiary-container': '#111111',
+        'light-error': '#111111',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#EAEAEA',
+        'light-on-error-container': '#111111',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#111111',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#EAEAEA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F7F7',
+        'light-surface-container': '#F2F2F2',
+        'light-surface-container-high': '#EBEBEB',
+        'light-surface-container-highest': '#E2E2E2',
+        'light-on-surface': '#111111',
+        'light-surface-variant': '#EBEBEB',
+        'light-on-surface-variant': '#555555',
+        'light-outline': '#858585',
+        'light-outline-variant': '#D9D9D9',
+        'light-inverse-surface': '#111111',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#D9D9D9',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#111111',
+        'dark-primary-container': '#262626',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#858585',
+        'dark-on-secondary': '#111111',
+        'dark-secondary-container': '#2E2E2E',
+        'dark-on-secondary-container': '#FFFFFF',
+        'dark-tertiary': '#CCCCCC',
+        'dark-on-tertiary': '#111111',
+        'dark-tertiary-container': '#262626',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFFFFF',
+        'dark-on-error': '#111111',
+        'dark-error-container': '#2E2E2E',
+        'dark-on-error-container': '#FFFFFF',
+        'dark-background': '#111111',
+        'dark-on-background': '#FFFFFF',
+        'dark-surface': '#111111',
+        'dark-surface-dim': '#111111',
+        'dark-surface-bright': '#262626',
+        'dark-surface-container-lowest': '#111111',
+        'dark-surface-container-low': '#1A1A1A',
+        'dark-surface-container': '#222222',
+        'dark-surface-container-high': '#2B2B2B',
+        'dark-surface-container-highest': '#333333',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-variant': '#2B2B2B',
+        'dark-on-surface-variant': '#CCCCCC',
+        'dark-outline': '#858585',
+        'dark-outline-variant': '#333333',
+        'dark-inverse-surface': '#FFFFFF',
+        'dark-inverse-on-surface': '#111111',
+        'dark-inverse-primary': '#555555',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'brand-display': ['36px', { lineHeight: '40px', letterSpacing: '2px', fontWeight: '700' }],
+        'brand-display-mobile': ['26px', { lineHeight: '32px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'display-lg': ['36px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-code': ['14px', { lineHeight: '20px', letterSpacing: '1px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="border-b border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col">
+          <span data-component-id="typography-brand" data-component-type="typography" data-component-variant="display" data-design-text-token="brand-display-mobile" class="font-display text-brand-display-mobile text-light-primary tracking-widest uppercase" dir="ltr">ARTIST ESI</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary tracking-widest uppercase" dir="ltr">THE ART OF GENTLEMAN</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="hidden sm:flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-md">آک</div>
+            <div>
+              <span data-design-text-token="label-lg" class="block font-label text-label-lg text-light-on-surface">آرش کاظمی</span>
+              <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant tabular-nums" dir="ltr">0912 345 6789</span>
+            </div>
+          </div>
+          <button type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-primary text-light-on-primary px-gutter-md py-2.5 font-label text-label-md hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">رزرو نوبت جدید</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Layout -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Sidebar Navigation -->
+      <aside class="lg:col-span-3 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+        <button type="button" onclick="switchCustomerTab(&#39;upcoming&#39;)" id="tab-btn-upcoming" class="w-full flex items-center justify-between gap-gutter-sm rounded-lg bg-light-surface-container px-gutter-md py-3 font-label text-label-lg text-light-primary text-right">
+          <span class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">event_upcoming</span>
+            <span data-design-text-token="label-lg">رزروهای آینده</span>
+          </span>
+          <span class="inline-flex items-center justify-center min-w-6 h-6 rounded-full bg-light-primary text-light-on-primary px-2 font-label text-label-sm tabular-nums">۲</span>
+        </button>
+
+        <button type="button" onclick="switchCustomerTab(&#39;history&#39;)" id="tab-btn-history" class="w-full flex items-center gap-gutter-sm rounded-lg px-gutter-md py-3 font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low text-right">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">history</span>
+          <span data-design-text-token="label-lg">تاریخچه رزروها</span>
+        </button>
+
+        <button type="button" onclick="switchCustomerTab(&#39;profile&#39;)" id="tab-btn-profile" class="w-full flex items-center gap-gutter-sm rounded-lg px-gutter-md py-3 font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low text-right">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+          <span data-design-text-token="label-lg">اطلاعات شخصی</span>
+        </button>
+
+        <div class="mt-gutter-md pt-gutter-md border-t border-light-outline-variant px-gutter-sm">
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant leading-relaxed text-balance">
+            قانون لغو: لغو نوبت فقط تا ۲ ساعت قبل از زمان رزرو امکان‌پذیر است.
+          </p>
+        </div>
+      </aside>
+
+      <!-- Main Panel Content -->
+      <div class="lg:col-span-9 flex flex-col gap-gutter-lg">
+
+        <!-- TAB: UPCOMING BOOKINGS -->
+        <section id="tab-upcoming" class="flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <div>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">رزروهای آینده</h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">نوبت‌های پیش‌روی شما با امکان مشاهده جزئیات، لغو و درخواست تغییر زمان</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Card 1: Cancellable (> 2h left) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvE41Nh_NqihNegHFc6ot_XdbhO-yWww4G4iYGnKxFLOXR2yixuTW2iQBnyO7ggyZZnTT1Uh7TFsnP3zrGHiAG227d3lswTL_ZyWIiGDYI1ptGWvKjFL17P3KNbTT9Wm3Qv4q2TaMutL2agF-h6b7nI8dRLSRm0f5k35HrjoMQDcETYBb7tsmtE__lLk9uRdDJQOfCkJAP4JqsSWR6_1r7sMZHEu-xLxWRjbVQrRS2czYrrFI" alt="Artist Esi" class="w-11 h-11 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="543d385599e7b5ff===../../images/barber_esi.jpg">
+                    <div>
+                      <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">اصلاح و کوتاهی مو</h2>
+                      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant" dir="ltr">Artist Esi</p>
+                    </div>
+                  </div>
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1 rounded-full bg-success-container text-on-success-container px-3 py-1 font-label text-label-sm">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="label-sm">تأیید شده</span>
+                  </span>
+                </header>
+
+                <div class="rounded-lg bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">شناسه رزرو</span>
+                    <span data-design-text-token="mono-code" class="font-mono text-mono-code text-light-primary tabular-nums" dir="ltr">AE-8492</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">زمان نوبت</span>
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums">چهارشنبه ۲۴ دی • ۱۷:۰۰</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">هزینه نهایی</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">مطابق تعرفه پنل مدیریت</span>
+                  </div>
+                </div>
+              </div>
+
+              <footer class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <button type="button" onclick="openRescheduleModal(&#39;AE-8492&#39;)" class="rounded-full border border-light-outline-variant px-gutter-md py-2 font-label text-label-md text-light-on-surface hover:bg-light-surface-container">
+                  <span data-design-text-token="label-md">درخواست تغییر زمان</span>
+                </button>
+                <button type="button" class="rounded-full bg-light-error-container px-gutter-md py-2 font-label text-label-md text-light-on-error-container hover:bg-light-error hover:text-light-on-error">
+                  <span data-design-text-token="label-md">لغو نوبت</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 2: Within 2 hours (Cancel disabled per rule) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvE41Nh_NqihNegHFc6ot_XdbhO-yWww4G4iYGnKxFLOXR2yixuTW2iQBnyO7ggyZZnTT1Uh7TFsnP3zrGHiAG227d3lswTL_ZyWIiGDYI1ptGWvKjFL17P3KNbTT9Wm3Qv4q2TaMutL2agF-h6b7nI8dRLSRm0f5k35HrjoMQDcETYBb7tsmtE__lLk9uRdDJQOfCkJAP4JqsSWR6_1r7sMZHEu-xLxWRjbVQrRS2czYrrFI" alt="Artist Esi" class="w-11 h-11 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="543d385599e7b5ff===../../images/barber_esi.jpg">
+                    <div>
+                      <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">اصلاح و فرم‌دهی ریش</h2>
+                      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant" dir="ltr">Artist Esi</p>
+                    </div>
+                  </div>
+                  <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1 rounded-full bg-warning-container text-on-warning-container px-3 py-1 font-label text-label-sm">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">schedule</span>
+                    <span data-design-text-token="label-sm">نزدیک به نوبت</span>
+                  </span>
+                </header>
+
+                <div class="rounded-lg bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">شناسه رزرو</span>
+                    <span data-design-text-token="mono-code" class="font-mono text-mono-code text-light-primary tabular-nums" dir="ltr">AE-8501</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">زمان نوبت</span>
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums">امروز • ۱۴:۳۰</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">هزینه نهایی</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">مطابق تعرفه پنل مدیریت</span>
+                  </div>
+                </div>
+              </div>
+
+              <footer class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <button type="button" onclick="openRescheduleModal(&#39;AE-8501&#39;)" class="rounded-full border border-light-outline-variant px-gutter-md py-2 font-label text-label-md text-light-on-surface hover:bg-light-surface-container">
+                    <span data-design-text-token="label-md">درخواست تغییر زمان</span>
+                  </button>
+                  <button type="button" disabled class="rounded-full bg-light-surface-container-highest px-gutter-md py-2 font-label text-label-md text-light-on-surface-variant opacity-60 cursor-not-allowed">
+                    <span data-design-text-token="label-md">لغو نوبت (کمتر از ۲ ساعت)</span>
+                  </button>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">کمتر از ۲ ساعت تا نوبت باقی است؛ لغو سیستمی غیرفعال است.</span>
+              </footer>
+            </article>
+          </div>
+        </section>
+
+        <!-- TAB: HISTORY -->
+        <section id="tab-history" hidden class="flex flex-col gap-gutter-lg">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">تاریخچه رزروها</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">سوابق نوبت‌های تکمیل‌شده و لغوشده شما در ARTIST ESI</p>
+          </div>
+
+          <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-x-auto">
+            <table class="w-full text-right border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                  <th class="px-gutter-lg py-3 font-label text-label-md text-light-on-surface-variant">شناسه</th>
+                  <th class="px-gutter-lg py-3 font-label text-label-md text-light-on-surface-variant">خدمت و آرایشگر</th>
+                  <th class="px-gutter-lg py-3 font-label text-label-md text-light-on-surface-variant">تاریخ و ساعت</th>
+                  <th class="px-gutter-lg py-3 font-label text-label-md text-light-on-surface-variant">مبلغ</th>
+                  <th class="px-gutter-lg py-3 font-label text-label-md text-light-on-surface-variant">وضعیت</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr>
+                  <td class="px-gutter-lg py-4 font-mono text-mono-code text-light-primary tabular-nums" dir="ltr">AE-8410</td>
+                  <td class="px-gutter-lg py-4">
+                    <span class="block font-title text-title-md text-light-on-surface">اصلاح و کوتاهی مو</span>
+                    <span class="block font-body text-body-md text-light-on-surface-variant" dir="ltr">Artist Esi</span>
+                  </td>
+                  <td class="px-gutter-lg py-4 font-body text-body-md text-light-on-surface tabular-nums">۱۲ دی ۱۴۰۵ • ۱۶:۰۰</td>
+                  <td class="px-gutter-lg py-4 font-body text-body-md text-light-on-surface">مطابق تعرفه پنل مدیریت</td>
+                  <td class="px-gutter-lg py-4">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-success-container text-on-success-container px-3 py-1 font-label text-label-sm">تکمیل شده</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-lg py-4 font-mono text-mono-code text-light-primary tabular-nums" dir="ltr">AE-8355</td>
+                  <td class="px-gutter-lg py-4">
+                    <span class="block font-title text-title-md text-light-on-surface">اصلاح تخصصی مو و ریش</span>
+                    <span class="block font-body text-body-md text-light-on-surface-variant" dir="ltr">Artist Esi</span>
+                  </td>
+                  <td class="px-gutter-lg py-4 font-body text-body-md text-light-on-surface tabular-nums">۲۸ آذر ۱۴۰۵ • ۱۸:۰۰</td>
+                  <td class="px-gutter-lg py-4 font-body text-body-md text-light-on-surface">مطابق تعرفه پنل مدیریت</td>
+                  <td class="px-gutter-lg py-4">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-light-error-container text-light-on-error-container px-3 py-1 font-label text-label-sm">لغو شده</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- TAB: PROFILE -->
+        <section id="tab-profile" hidden class="flex flex-col gap-gutter-lg">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">اطلاعات شخصی</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">مدیریت مشخصات تماس و ترجیحات آرایشگر</p>
+          </div>
+
+          <form class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">نام و نام خانوادگی</span>
+              <input type="text" value="آرش کاظمی" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">شماره موبایل</span>
+              <input type="tel" dir="ltr" value="09123456789" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-3 font-body text-body-md text-light-on-surface text-left tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <div class="sm:col-span-2 flex justify-end pt-gutter-sm">
+              <button type="button" class="rounded-full bg-light-primary text-light-on-primary px-gutter-xl py-3 font-label text-label-lg hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg">ذخیره تغییرات</span>
+              </button>
+            </div>
+          </form>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Reschedule Request Modal -->
+    <div id="reschedule-modal" hidden class="fixed inset-0 z-50 bg-light-scrim/50 flex items-center justify-center p-gutter-md">
+      <div class="max-w-md w-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">درخواست تغییر زمان رزرو</h2>
+          <button type="button" onclick="closeRescheduleModal()" aria-label="بستن" class="w-9 h-9 rounded-full hover:bg-light-surface-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">زمان جدید پیشنهادی خود را برای نوبت <span id="modal-booking-id" class="font-mono text-light-primary" dir="ltr">AE-8492</span> انتخاب کنید.</p>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <input type="text" value="پنج‌شنبه ۲۵ دی" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md">
+          <input type="text" dir="ltr" value="18:00" class="rounded-md border border-light-outline-variant px-3 py-2 font-body text-body-md text-left tabular-nums">
+        </div>
+        <div class="flex justify-end gap-gutter-sm pt-gutter-sm">
+          <button type="button" onclick="closeRescheduleModal()" class="rounded-full border border-light-outline-variant px-gutter-md py-2 font-label text-label-md">انصراف</button>
+          <button type="button" onclick="closeRescheduleModal()" class="rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2 font-label text-label-md">ثبت درخواست</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function switchCustomerTab(tab) {
+      ['upcoming', 'history', 'profile'].forEach(t => {
+        document.getElementById('tab-' + t).hidden = t !== tab;
+        const btn = document.getElementById('tab-btn-' + t);
+        if (t === tab) {
+          btn.className = 'w-full flex items-center justify-between gap-gutter-sm rounded-lg bg-light-surface-container px-gutter-md py-3 font-label text-label-lg text-light-primary text-right';
+        } else {
+          btn.className = 'w-full flex items-center justify-between gap-gutter-sm rounded-lg px-gutter-md py-3 font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container-low text-right';
+        }
+      });
+    }
+
+    function openRescheduleModal(id) {
+      document.getElementById('modal-booking-id').textContent = id;
+      document.getElementById('reschedule-modal').hidden = false;
+    }
+
+    function closeRescheduleModal() {
+      document.getElementById('reschedule-modal').hidden = true;
+    }
+  </script>
+
+
+</body></html>
